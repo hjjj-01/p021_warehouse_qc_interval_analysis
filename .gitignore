@@ -1,0 +1,25 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+runtime/
+web/node_modules/
+
+# --- P028 version control additions (2026-12-25) ---
+node_modules.*/
+.venv*/
+venv/
+*.log
+*.sqlite
+*.sqlite3
+*.db
+Thumbs.db
+.DS_Store
+*token*.json
+*credentials*.json
+*.pem
+*.key
+04_交付物/releases/*.zip
+04_交付物/releases/*.tar.gz
+04_交付物/*.tar.gz
+04_交付物/*.zip

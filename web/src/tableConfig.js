@@ -1,0 +1,58 @@
+export const vxeTableGlobalConfig = {
+  authId: '6ie0mgkruppqvvs0',
+  size: 'mini',
+  version: 0,
+  zIndex: 99_999,
+  loading: { text: '加载中...' },
+  table: {
+    size: 'mini',
+    stripe: true,
+    border: 'full',
+    align: 'left',
+    autoResize: false,
+    columnConfig: { resizable: true, isHover: true },
+    rowConfig: { isCurrent: true, isHover: true },
+    emptyText: '暂无数据',
+    treeConfig: {
+      rowField: 'id', parentField: 'parentId', childrenField: 'children',
+      indent: 20, showIcon: true,
+    },
+    showOverflow: 'tooltip',
+  },
+  grid: {
+    size: 'mini', stripe: true, border: 'full', align: 'left', autoResize: true,
+    emptyText: '暂无数据', showOverflow: 'tooltip',
+    columnConfig: { resizable: true },
+    minHeight: 180,
+    formConfig: { enabled: false },
+    toolbarConfig: {
+      import: false, export: false, refresh: true, print: false, zoom: true, custom: true,
+    },
+    customConfig: { mode: 'modal' },
+    proxyConfig: {
+      autoLoad: true,
+      response: { result: 'list', total: 'total' },
+      showActiveMsg: true, showResponseMsg: false,
+    },
+    pagerConfig: {
+      enabled: true, border: false, background: false, autoHidden: true, perfect: true,
+      pageSize: 10, pagerCount: 7, pageSizes: [5, 10, 15, 20, 50, 100, 200, 500],
+      layouts: ['Sizes', 'PrevJump', 'PrevPage', 'Number', 'NextPage', 'NextJump', 'FullJump', 'Total'],
+    },
+    sortConfig: { multiple: true },
+    round: true,
+  },
+  pager: {
+    background: false, autoHidden: false, perfect: true, pageSize: 10, pagerCount: 7,
+    pageSizes: [10, 15, 20, 50, 100],
+    layouts: ['PrevJump', 'PrevPage', 'Jump', 'PageCount', 'NextPage', 'NextJump', 'Sizes', 'Total'],
+  },
+  input: { clearable: true, digits: 0, controls: false },
+  form: { titleColon: true },
+  modal: {
+    width: 800, height: 600, minWidth: 460, minHeight: 320,
+    showZoom: true, resize: true, marginSize: 0, remember: false,
+    destroyOnClose: true, storage: true, transfer: true, showFooter: true,
+    mask: true, maskClosable: true, escClosable: true,
+  },
+};
